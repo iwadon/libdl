@@ -1,6 +1,8 @@
 # References
 
-No code was copied from these sources.
+These sources were read to learn file formats, interfaces and behavior. No code
+was copied or translated from them, so their licenses do not apply to this
+library. Each source remains under its own terms.
 
 - HLK v3.01 source by そると (included in the HLKX repository as HLK301S.LZH), https://github.com/kg68k/hlkx - meaning of the object file commands, operators and range checks, numbering of references, alignment records (`src/dlobj.c`)
 - HLKX v1.1.0 by TcbnErik, https://github.com/kg68k/hlkx - linker options (`Makefile`); its output gave the expected values of the expression tests (`test/t_dl.c`)
