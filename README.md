@@ -75,8 +75,10 @@ To use `has060x.x`, set the environment variable `GCC_AS` to `has060x` and run
 make test LIBS="CLIB.L DOSLIB.L IOCSLIB.L FLOATFNC.L -lgnu"
 ```
 
-Tested with Human68k 3.02 on emulated 68000 machines, not on real hardware or
-on a 68020 or later.
+Tested with Human68k 3.02 on emulated machines with a 68000 and a 68030 (caches
+on), not on real hardware. The library invalidates the instruction cache after
+loading, but the emulator does not model cache contents, so the effect of that
+is untested.
 
 ## References and license
 
