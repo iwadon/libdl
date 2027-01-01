@@ -1,6 +1,6 @@
 # libdl - run-time linking for Human68k
 
-**English** | [日本語](README.ja.md)
+**English** | [日本語](README_ja.md)
 
 A C library that loads Human68k object files (`*.o`) and archives (`*.a`) at
 run time, links them, and lets you call them. Like a linker, it interprets the
